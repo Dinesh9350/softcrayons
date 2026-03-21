@@ -1,0 +1,51 @@
+export const successData = [
+  {
+    id: 1,
+    title: "Getting ready for a job interview",
+    desc: "We provide free mock interview sessions.Take free classes to help you get ready for an interview to boost your confiden ce and your chances of getting the job.",
+    icon: "/images/success/success1.svg",
+    tagColor: "bg-[#CEDAFA]",
+  },
+  {
+    id: 2,
+    title: "Unlimited classes to clear doubts",
+    desc: "You can get extra help with your learning by going to daily doubt-solving sessions and getting unlimited backup lessons for free.",
+    icon: "/images/success/success2.svg",
+    tagColor: "bg-[#5F93EA]",
+  },
+  {
+    id: 3,
+    title: "Free Tools to Use for Practice",
+    desc: "You can use tools and platforms that are useful in your field for free.",
+    icon: "/images/success/success3.svg",
+    tagColor: "bg-[#FF9043]",
+  },
+  {
+    id: 4,
+    title: "100% Placement Assistance",
+    desc: "We provide complete placement support, including job referrals, interview preparation, and career guidance to help you get placed.",
+    icon: "/images/success/success4.svg",
+    titleBgColor: "bg-[#FFCAB6]",
+  },
+  {
+    id: 5,
+    title: "Industry Expert Trainers",
+    desc: "Learn from professionals with 10+ years of real-world digital marketing experience working with top brands.",
+    icon: "/images/success/success5.svg",
+    tagColor: "bg-[#FFCAB6]",
+  },
+  {
+    id: 6,
+    title: "Doubt sessions whenever you want",
+    desc: "Did you miss a class or want to go over what you learned? You can listen to recorded sessions at any time and from any place, and you can go at your own pace.",
+    icon: "/images/success/success6.svg",
+    titleBgColor: "bg-[#FFCAB6]",
+  },
+  {
+    id: 7,
+    title: "Learning with an expert in a classroom or online",
+    desc: "You can learn directly from experts in the field by taking interactive classes in person or online from home or work.",
+    icon: "/images/success/success7.svg",
+    tagColor: "bg-[#FFE5DD]",
+  },
+];
